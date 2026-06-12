@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adéola LASSISSI – Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#hero" class="logo">A.LASSISSI</a>
+      <ul class="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#education">Formation</a></li>
+        <li><a href="#experience">Expérience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">Bonjour, je suis</p>
+      <h1>Adéola LASSISSI</h1>
+      <h2 class="typewriter">Étudiant Ingénieur – Conception Mécanique</h2>
+      <p class="hero-text">
+        Étudiant en 2<sup>e</sup> année à JUNIA HEI (Lille), spécialisé en conception mécanique
+        (CAO, FAO, fabrication additive, calcul de structure). Passionné par l'aéronautique,
+        l'automobile et l'industrie. À la recherche d'un <strong>stage de 3 mois</strong> ou d'une <strong>alternance</strong>.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+        <a href="CV_LASSISSI.pdf" class="btn btn-secondary" download>Télécharger mon CV</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+        <a href="mailto:m.adeola.lassissi@gmail.com" aria-label="Email">@</a>
+        <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2 class="section-title">À propos de moi</h2>
+    <div class="about-content">
+      <div class="about-text">
+        <p>
+          Étudiant en 2<sup>e</sup> année du cycle ingénieur à <strong>JUNIA HEI</strong> (Lille),
+          spécialité <strong>Conception Mécanique</strong>. Je possède des compétences en
+          modélisation 3D/2D (SolidWorks, CAO, FAO), en calcul de structure et en fabrication additive.
+        </p>
+        <p>
+          Passionné par l'aéronautique, l'automobile et l'industrie, je recherche un
+          <strong>stage de 3 mois</strong> (ou une alternance) pour préparer ma 5<sup>e</sup> année
+          en contrat de professionnalisation. Mobile sur la France entière.
+        </p>
+        <div class="about-info">
+          <div class="info-item"><span>📍</span> Lyon 7 (69) & Lille (59)</div>
+          <div class="info-item"><span>📧</span> m.adeola.lassissi@gmail.com</div>
+          <div class="info-item"><span>📱</span> +33 7 51 07 46 21</div>
+          <div class="info-item"><span>🚗</span> Permis B (en cours)</div>
+        </div>
+      </div>
+      <div class="about-languages">
+        <h3>Langues</h3>
+        <div class="lang-item">
+          <span>Français</span>
+          <div class="bar"><div class="bar-fill" style="width: 100%;"></div></div>
+          <small>Courant (C1/C2)</small>
+        </div>
+        <div class="lang-item">
+          <span>Anglais</span>
+          <div class="bar"><div class="bar-fill" style="width: 70%;"></div></div>
+          <small>Intermédiaire (B2)</small>
+        </div>
+        <div class="lang-item">
+          <span>Espagnol</span>
+          <div class="bar"><div class="bar-fill" style="width: 25%;"></div></div>
+          <small>Débutant (A1)</small>
+        </div>
+        <div class="lang-item">
+          <span>Yoruba</span>
+          <div class="bar"><div class="bar-fill" style="width: 100%;"></div></div>
+          <small>Langue maternelle</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section section-alt">
+    <h2 class="section-title">Compétences techniques</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>CAO / Simulation</h3>
+        <ul>
+          <li>SolidWorks</li>
+          <li>SolidWorks Simulation</li>
+          <li>EFFICN+</li>
+          <li>FAO</li>
+          <li>Rétro-conception</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h3>Fabrication</h3>
+        <ul>
+          <li>Fabrication additive (FDM)</li>
+          <li>UltiMaker Cura</li>
+          <li>Scanner 3D</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h3>Données / Code</h3>
+        <ul>
+          <li>Python</li>
+          <li>MATLAB</li>
+          <li>Power BI</li>
+          <li>SQL (notions)</li>
+          <li>Pack Office</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h3>Méthodes</h3>
+        <ul>
+          <li>Calcul de structure</li>
+          <li>Gestion de projet</li>
+          <li>Cahier des charges</li>
+          <li>5S</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h3>Soft skills</h3>
+        <ul>
+          <li>Travail d'équipe</li>
+          <li>Autonomie</li>
+          <li>Rigueur</li>
+          <li>Adaptabilité</li>
+          <li>Curiosité</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <h2 class="section-title">Projets académiques</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-image" style="background: linear-gradient(135deg, #2563eb, #1e293b);">
+          <span class="project-icon">🦴</span>
+        </div>
+        <div class="project-body">
+          <h3>Étude et conception d'une prothèse tibiale</h3>
+          <p class="project-date">JUNIA HEI, Lille — 2024-2025</p>
+          <ul>
+            <li>Calcul et simulation des efforts mécaniques sur modèles existants (SolidWorks Simulation)</li>
+            <li>Élaboration d'une conception innovante et d'un prototype optimisé pour le confort patient</li>
+          </ul>
+          <div class="project-tags">
+            <span>SolidWorks</span>
+            <span>Simulation</span>
+            <span>Prototypage</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-image" style="background: linear-gradient(135deg, #0ea5e9, #1e293b);">
+          <span class="project-icon">⚙️</span>
+        </div>
+        <div class="project-body">
+          <h3>Intégration d'un système intelligent sur machine CNC</h3>
+          <p class="project-date">JUNIA HEI, Lille — 2024-2025</p>
+          <ul>
+            <li>Sélection et intégration de capteurs pour la détection de l'origine machine</li>
+            <li>Rédaction d'un cahier des charges fonctionnel et technique</li>
+            <li>Création d'une plateforme de gestion des machines du FabLab CM de JUNIA</li>
+          </ul>
+          <div class="project-tags">
+            <span>CNC</span>
+            <span>Capteurs</span>
+            <span>Cahier des charges</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section section-alt">
+    <h2 class="section-title">Formation</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-date">2024 – 2027</div>
+        <div class="timeline-content">
+          <h3>Ingénieur Généraliste – Conception Mécanique</h3>
+          <p class="timeline-place">JUNIA Haute École d'Ingénieur (HEI), Lille, France</p>
+          <p>Cours clés : Construction mécanique, Fabrication additive, Rétro-conception, FAO, CAO,
+            Calcul de structure, Vibrations, Matériaux, Gestion de projet, Organisation d'entreprise.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2022 – 2024</div>
+        <div class="timeline-content">
+          <h3>Classe Préparatoire MPSI</h3>
+          <p class="timeline-place">Lycée Marie Stella, Cotonou, Bénin — Mention Bien</p>
+          <p>Mathématiques, Physique, Sciences de l'Ingénieur</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2022</div>
+        <div class="timeline-content">
+          <h3>Baccalauréat Scientifique – Série C</h3>
+          <p class="timeline-place">Lycée CCMRD, Porto-Novo, Bénin — Mention Assez-Bien</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section">
+    <h2 class="section-title">Expériences professionnelles</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-date">Juil. – Août 2023</div>
+        <div class="timeline-content">
+          <h3>Assistant Technique – Administration réseau et informatique</h3>
+          <p class="timeline-place">Direction Générale des Impôts (DGI), Cotonou, Bénin</p>
+          <ul>
+            <li>Assistance à l'administration réseau et à la gestion du parc informatique</li>
+            <li>Requêtes SQL simples ; support technique aux utilisateurs sur les outils internes</li>
+            <li>Participation à la maintenance et à la sécurité du système d'information</li>
+            <li>Rédaction de documentation technique et d'un guide de navigation pour la page web interne</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title" style="margin-top: 4rem;">Certifications & Divers</h2>
+    <div class="extra-grid">
+      <div class="extra-card">
+        <span class="extra-icon">🏅</span>
+        <p>Attestation de réussite – Prévention en Santé et Sécurité au Travail (SST Sup)</p>
+      </div>
+      <div class="extra-card">
+        <span class="extra-icon">🚴</span>
+        <p>Membre actif – Club sportif ALL Sport La Catho, depuis février 2025 (Vélo & course à pied)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section section-alt">
+    <h2 class="section-title">Me contacter</h2>
+    <div class="contact-content">
+      <div class="contact-info">
+        <p>N'hésitez pas à me contacter pour toute opportunité de stage, d'alternance ou simplement pour échanger.</p>
+        <a class="contact-link" href="mailto:m.adeola.lassissi@gmail.com">📧 m.adeola.lassissi@gmail.com</a>
+        <a class="contact-link" href="tel:+33751074621">📱 +33 7 51 07 46 21</a>
+        <a class="contact-link" href="https://www.linkedin.com/" target="_blank" rel="noopener">🔗 LinkedIn</a>
+        <p class="contact-location">📍 Lyon 7 (69) & Lille (59) — Mobile sur toute la France</p>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <input type="text" name="name" placeholder="Votre nom" required />
+        <input type="email" name="email" placeholder="Votre email" required />
+        <textarea name="message" rows="5" placeholder="Votre message" required></textarea>
+        <button type="submit" class="btn btn-primary">Envoyer</button>
+        <p class="form-note" id="form-note"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Adéola LASSISSI — Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
