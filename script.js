@@ -37,12 +37,44 @@ revealElements.forEach((el) => observer.observe(el));
 // ===== Footer year =====
 document.getElementById('year').textContent = new Date().getFullYear();
 
-// ===== Contact form (demo only - no backend) =====
+// ===== Contact form (FormSubmit — les messages arrivent par email) =====
 const form = document.getElementById('contact-form');
 const formNote = document.getElementById('form-note');
+const submitBtn = document.getElementById('contact-submit');
+const FORM_ENDPOINT = 'https://formsubmit.co/ajax/m.adeola.lassissi@gmail.com';
 
-form.addEventListener('submit', (e) => {
+form.addEventListener('submit', async (e) => {
   e.preventDefault();
-  formNote.textContent = 'Merci pour votre message ! Je vous répondrai au plus vite.';
-  form.reset();
+
+  const data = Object.fromEntries(new FormData(form));
+  // Le piège anti-spam : si ce champ caché est rempli, c'est un robot.
+  if (data._honey) return;
+
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Envoi en cours...';
+  formNote.textContent = '';
+
+  try {
+    const resp = await fetch(FORM_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({
+        name: data.name,
+        email: data.email,
+        message: data.message,
+        _subject: `Portfolio — nouveau message de ${data.name}`,
+        _template: 'table',
+      }),
+    });
+    if (!resp.ok) throw new Error('HTTP ' + resp.status);
+
+    formNote.textContent = 'Merci pour votre message ! Je vous répondrai au plus vite.';
+    form.reset();
+  } catch (err) {
+    formNote.textContent =
+      "L'envoi a échoué — écrivez-moi directement à m.adeola.lassissi@gmail.com";
+  } finally {
+    submitBtn.disabled = false;
+    submitBtn.textContent = 'Envoyer';
+  }
 });

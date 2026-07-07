@@ -275,7 +275,9 @@
         <input type="text" name="name" placeholder="Votre nom" required />
         <input type="email" name="email" placeholder="Votre email" required />
         <textarea name="message" rows="5" placeholder="Votre message" required></textarea>
-        <button type="submit" class="btn btn-primary">Envoyer</button>
+        <!-- Piège anti-spam (invisible pour les humains) -->
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+        <button type="submit" class="btn btn-primary" id="contact-submit">Envoyer</button>
         <p class="form-note" id="form-note"></p>
       </form>
     </div>
