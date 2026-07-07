@@ -1,0 +1,10 @@
+{
+  "name": "portefolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portfolio d'Adéola LASSISSI avec assistant IA (Claude Fable 5)",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.110.0"
+  }
+}
