@@ -96,6 +96,20 @@ panel.innerHTML = `
 document.body.appendChild(fab);
 document.body.appendChild(panel);
 
+// En mode déployé, on ne montre le bouton que si le backend /api/chat
+// existe réellement (Vercel). Sur un hébergeur purement statique comme
+// GitHub Pages, le widget reste invisible plutôt que d'afficher un
+// assistant en panne.
+if (!DIRECT_MODE) {
+  fab.style.display = "none";
+  fetch("/api/chat", { method: "GET" })
+    .then((r) => {
+      // 405 = la fonction existe (elle refuse juste le GET) ; 404 = absente.
+      if (r.status !== 404) fab.style.display = "";
+    })
+    .catch(() => { /* backend injoignable : le bouton reste masqué */ });
+}
+
 const body = panel.querySelector("#ai-body");
 body.style.cssText = "display:flex;flex-direction:column;flex:1;min-height:0;";
 
