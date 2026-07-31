@@ -548,6 +548,24 @@ img {
 .extra-card p {
   color: var(--color-text-muted);
   font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.cert-link {
+  display: inline-block;
+  margin-top: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-primary-light);
+  border: 1px solid rgba(96, 165, 250, 0.4);
+  padding: 0.3rem 0.8rem;
+  border-radius: 50px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.cert-link:hover {
+  background: var(--color-primary-light);
+  color: var(--color-bg);
 }
 
 /* ===== Contact ===== */
