@@ -1,5 +1,8 @@
 /* ===== Assistant IA — Widget ===== */
 
+/* Pour réafficher l'assistant, supprimer les 3 lignes ci-dessous */
+.ai-fab, .ai-panel { display: none !important; }
+
 :root {
   --ai-glow: rgba(37, 99, 235, 0.45);
   --ai-gradient: linear-gradient(135deg, #2563eb 0%, #60a5fa 60%, #818cf8 100%);
