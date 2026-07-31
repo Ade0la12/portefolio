@@ -34,6 +34,27 @@ const observer = new IntersectionObserver(
 
 revealElements.forEach((el) => observer.observe(el));
 
+// ===== Modale certificat =====
+function openCertModal(src) {
+  document.getElementById('cert-iframe').src = src;
+  document.getElementById('cert-modal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeCertModal() {
+  document.getElementById('cert-modal').classList.remove('open');
+  document.getElementById('cert-iframe').src = '';
+  document.body.style.overflow = '';
+}
+
+document.getElementById('cert-modal').addEventListener('click', (e) => {
+  if (e.target === document.getElementById('cert-modal')) closeCertModal();
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeCertModal();
+});
+
 // ===== Footer year =====
 document.getElementById('year').textContent = new Date().getFullYear();
 

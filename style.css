@@ -568,6 +568,62 @@ img {
   color: var(--color-bg);
 }
 
+/* ===== Modale certificat ===== */
+.cert-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  z-index: 2000;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.cert-modal.open {
+  display: flex;
+}
+
+.cert-modal-inner {
+  position: relative;
+  width: 100%;
+  max-width: 860px;
+  height: 85vh;
+  background: var(--color-card);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+}
+
+.cert-modal-close {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.7rem;
+  z-index: 10;
+  background: rgba(15,23,42,0.8);
+  border: none;
+  color: #fff;
+  font-size: 1.1rem;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.cert-modal-close:hover {
+  background: var(--color-primary);
+}
+
+#cert-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
 /* ===== Contact ===== */
 .contact-content {
   display: grid;

@@ -288,14 +288,14 @@
         <span class="extra-icon">🏅</span>
         <div>
           <p>Attestation de réussite – Prévention en Santé et Sécurité au Travail (SST Sup)</p>
-          <a href="Attestation_de_reusssite_Prevention_Sup.pdf" target="_blank" rel="noopener" class="cert-link">Voir le certificat</a>
+          <button class="cert-link" onclick="openCertModal('Attestation_de_reusssite_Prevention_Sup.pdf')">Voir le certificat</button>
         </div>
       </div>
       <div class="extra-card">
         <span class="extra-icon">🐍</span>
         <div>
           <p>Python Essentials 1 – Cisco Networking Academy</p>
-          <a href="Python_Essentials_1_certificate_adeola-adio-mouchfik-lassissi-student-junia-com_66938690-2c7c-4d4c-8ada-e0629c8668d6.pdf" target="_blank" rel="noopener" class="cert-link">Voir le certificat</a>
+          <button class="cert-link" onclick="openCertModal('Python_Essentials_1_certificate_adeola-adio-mouchfik-lassissi-student-junia-com_66938690-2c7c-4d4c-8ada-e0629c8668d6.pdf')">Voir le certificat</button>
         </div>
       </div>
       <div class="extra-card">
@@ -333,6 +333,14 @@
   <footer class="footer">
     <p>&copy; <span id="year"></span> Adéola LASSISSI — Tous droits réservés.</p>
   </footer>
+
+  <!-- Modale certificat -->
+  <div id="cert-modal" class="cert-modal" role="dialog" aria-modal="true" aria-label="Aperçu du certificat">
+    <div class="cert-modal-inner">
+      <button class="cert-modal-close" onclick="closeCertModal()" aria-label="Fermer">✕</button>
+      <iframe id="cert-iframe" src="" title="Certificat"></iframe>
+    </div>
+  </div>
 
   <script src="script.js"></script>
   <script type="module" src="assistant.js"></script>
