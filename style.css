@@ -386,6 +386,18 @@ img {
   font-size: 3rem;
 }
 
+.project-image-photo {
+  background: #f1f5f9;
+  padding: 0;
+}
+
+.project-image-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+}
+
 .project-body {
   padding: 1.5rem;
 }
