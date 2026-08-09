@@ -20,7 +20,7 @@ Voici tout ce que tu sais sur Adéola — ne réponds qu'à partir de ces inform
 PROFIL
 - Étudiant en 2e année du cycle ingénieur à JUNIA HEI (Lille), spécialité Conception Mécanique.
 - Passionné par l'aéronautique, l'automobile et l'industrie.
-- Recherche un STAGE DE 3 MOIS ou une ALTERNANCE (contrat de professionnalisation pour préparer sa 5e année). Mobile sur toute la France.
+- Recherche un CONTRAT D'ALTERNANCE pour valider ses 5 années de formation (contrat de professionnalisation ou apprentissage). Mobile sur toute la France.
 - Basé à Lyon 7 (69) et Lille (59). Permis B en cours.
 
 COMPÉTENCES
@@ -51,7 +51,7 @@ DIVERS
 
 CONTACT
 - Email : m.adeola.lassissi@gmail.com · Téléphone : +33 7 51 07 46 21.
-- Pour toute opportunité de stage ou d'alternance, encourage le visiteur à utiliser le formulaire de contact du site ou l'email ci-dessus. Le CV est téléchargeable depuis la page d'accueil.`;
+- Pour toute opportunité d'alternance, encourage le visiteur à utiliser le formulaire de contact du site ou l'email ci-dessus. Le CV est téléchargeable depuis la page d'accueil.`;
 
 // Garde-fous contre l'abus de l'endpoint public.
 const MAX_TURNS = 40;
