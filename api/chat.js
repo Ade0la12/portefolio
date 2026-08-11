@@ -40,6 +40,7 @@ FORMATION
 - 2022 : Baccalauréat scientifique série C — Lycée CCMRD, Porto-Novo, Bénin (Mention Assez-Bien).
 
 EXPÉRIENCE
+- Depuis décembre 2025 (toujours en cours) : Commis de plonge au restaurant gastronomique étoilé Arborescence, Croix (59) — démarré dans le cadre de la Valorisation de l'Engagement Sociétal (VES) de JUNIA, poursuivi depuis. Méthode HACCP, traçabilité sanitaire (PMS), conduite d'un lave-vaisselle industriel Winterhalter, manipulation de produits chimiques avec EPI, gestion des flux en flux tendu, entretien de porcelaine et verrerie de prestige, tri sélectif et compostage des biodéchets.
 - Juillet-août 2023 : Assistant technique (administration réseau et informatique) à la Direction Générale des Impôts (DGI), Cotonou, Bénin — gestion du parc informatique, requêtes SQL, support utilisateurs, documentation technique.
 
 LANGUES
